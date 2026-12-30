@@ -1,0 +1,38 @@
+{
+  "passages": 6000,
+  "questions": 648,
+  "results": {
+    "keyword (BM25)": {
+      "hit@5": 0.599,
+      "recall@10": 0.474,
+      "mrr@10": 0.473,
+      "ndcg@10": 0.398
+    },
+    "embeddings": {
+      "hit@5": 0.779,
+      "recall@10": 0.652,
+      "mrr@10": 0.658,
+      "ndcg@10": 0.576
+    },
+    "hybrid": {
+      "hit@5": 0.73,
+      "recall@10": 0.613,
+      "mrr@10": 0.598,
+      "ndcg@10": 0.526
+    }
+  },
+  "ndcg_gap_95ci": {
+    "embeddings minus keyword (BM25)": [
+      0.153,
+      0.205
+    ],
+    "hybrid minus keyword (BM25)": [
+      0.113,
+      0.144
+    ],
+    "hybrid minus embeddings": [
+      -0.07,
+      -0.031
+    ]
+  }
+}
